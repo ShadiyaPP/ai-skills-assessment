@@ -1,0 +1,8 @@
+1. Create a Google Sheet and copy its spreadsheet ID.
+2. Paste google-apps-script/Code.gs into Extensions > Apps Script.
+3. Set SPREADSHEET_ID in Code.gs.
+4. Deploy Apps Script as Web App (Execute as Me; access Anyone); copy /exec URL.
+5. Deploy this folder to Netlify using Git.
+6. Add Netlify environment variable GOOGLE_SCRIPT_URL = Apps Script /exec URL.
+7. Redeploy, then test using your own email before sharing with learners.
+All questions use the same 60-second limit (10 minutes total answering time).
